@@ -1,0 +1,1 @@
+{"bin":{"create-scorchkit":"create.py"},"files":["create.py","publisher.pem","channel.json"],"license":"MIT","name":"@ignibyte/create-scorchkit","private":true,"version":"1.2.0"}
