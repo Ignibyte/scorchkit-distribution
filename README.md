@@ -3,13 +3,19 @@
 From the directory where you keep projects, run one command.
 
 ```sh
-npx --yes github:Ignibyte/scorchkit-distribution my-project
+npx --yes --allow-git=root github:Ignibyte/scorchkit-distribution my-project
 ```
 
 The command creates `my-project`, starts the local services and opens
 native OMP there. Choose a new folder name. To stop after the health
 check, append `--no-launch`. A first-time OMP user can configure a
 provider separately with `omp setup`. Keep the account in OMP.
+
+The command works with npm 11 and 12. The [Git option](https://docs.npmjs.com/cli/v12/using-npm/config/#allow-git)
+allows the requested package for this invocation. It leaves your npm
+configuration unchanged. To pin the bootstrap to this release, append
+`#v1.2.0` to the repository name. The launcher still checks the signed
+channel when selecting a kit.
 
 ## What to install first
 
